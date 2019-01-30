@@ -6,5 +6,6 @@
 **Radarr**
 
 * [Remote-Path-Mappings-explained-for-Sonarr-Radarr](https://github.com/TRaSH-/Tutorials-FAQ/blob/master/Remote-Path-Mappings-explained-for-Sonarr-Radarr.md)
+* [How to make sure Radarr doesn't snatch full Blurays](https://github.com/TRaSH-/Tutorials-FAQ/blob/master/How-to-make-sure-Radarr-doesnt-snatch-Full-BluRays.md#how-to-make-sure-radarr-doesnt-snatch-full-blurays-isobdmv)
 
 **Misc**
