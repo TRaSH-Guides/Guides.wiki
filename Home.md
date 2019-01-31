@@ -16,4 +16,4 @@ If you have suggestions , requests or just want to leave some feedback please us
 
 ------
 
-*Everything here you use on your own risk I won't be hold responsible if something happens to your collection!
+_Everything here you use on your own risk I won't be hold responsible if something happens to your collection!_
