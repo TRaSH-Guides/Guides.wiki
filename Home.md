@@ -14,6 +14,4 @@ Most things I tested myself and tried to see if I could tune them a bit more to 
 
 If you have suggestions , requests or just want to leave some feedback please use the `issues` tracker on the top.
 
-------
 
-_Everything here you use on your own risk I won't be hold responsible if something happens to your collection!_
