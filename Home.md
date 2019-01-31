@@ -1,4 +1,4 @@
-Welcome to the Tutorials-FAQ wiki!
+Welcome to the Tutorials/Guide-FAQ wiki!
 
 ### Here you will find a collection of tutorials/guides that I've made.
 
