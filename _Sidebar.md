@@ -1,6 +1,6 @@
 **Sonarr V3**
 
-* [Remote Path Mappings explained for Sonarr](https://github.com/TRaSH-/Tutorials-FAQ/blob/master/SonarrV3/Remote%20Path%20Mappings%20explained%20for%20Sonarr.md)
+* [Remote Path Mappings explained for Sonarr](https://github.com/TRaSH-/Tutorials-FAQ/blob/master/SonarrV3/Remote-Path-Mappings-explained-for-Sonarr.md)
 
 
 
